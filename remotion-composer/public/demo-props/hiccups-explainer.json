@@ -1,0 +1,114 @@
+{
+  "theme": "flat-motion-graphics",
+  "cuts": [
+    {
+      "id": "hiccup-hook",
+      "source": "",
+      "type": "hero_title",
+      "in_seconds": 0,
+      "out_seconds": 3.2,
+      "text": "Why Do We Get Hiccups?",
+      "subtitle": "The strange science behind a sound everyone makes",
+      "backgroundColor": "#0F172A"
+    },
+    {
+      "id": "hiccup-stat",
+      "source": "",
+      "type": "stat_card",
+      "in_seconds": 3.2,
+      "out_seconds": 7.5,
+      "stat": "4,000+",
+      "subtitle": "Hiccup episodes triggered every second, worldwide",
+      "accentColor": "#22D3EE",
+      "backgroundColor": "#0F172A"
+    },
+    {
+      "id": "hiccup-causes",
+      "source": "",
+      "type": "bar_chart",
+      "in_seconds": 7.5,
+      "out_seconds": 13.0,
+      "title": "What triggers hiccups the most",
+      "chartData": [
+        { "label": "Eating fast", "value": 34 },
+        { "label": "Soda / fizz", "value": 28 },
+        { "label": "Stress", "value": 21 },
+        { "label": "Excitement", "value": 17 }
+      ],
+      "chartColors": ["#22D3EE", "#A78BFA", "#F59E0B", "#34D399"],
+      "showGrid": true,
+      "showValues": true,
+      "backgroundColor": "#0F172A"
+    },
+    {
+      "id": "hiccup-mechanism",
+      "source": "",
+      "type": "text_card",
+      "in_seconds": 13.0,
+      "out_seconds": 18.5,
+      "text": "Your diaphragm spasms.\nThe glottis snaps shut.\nThat's the 'hic' sound.",
+      "color": "#F8FAFC",
+      "backgroundColor": "#0F172A"
+    },
+    {
+      "id": "hiccup-fun-fact",
+      "source": "",
+      "type": "callout",
+      "in_seconds": 18.5,
+      "out_seconds": 23.5,
+      "text": "Charles Osborne hiccupped continuously for 68 years — from 1922 to 1990.",
+      "callout_type": "quote",
+      "title": "Guinness World Record",
+      "backgroundColor": "#1E293B",
+      "accentColor": "#F59E0B"
+    },
+    {
+      "id": "hiccup-cure",
+      "source": "",
+      "type": "kpi_grid",
+      "in_seconds": 23.5,
+      "out_seconds": 28.5,
+      "title": "Why home 'cures' feel like they work",
+      "columns": 2,
+      "chartData": [
+        { "label": "Hold breath", "value": 8 },
+        { "label": "Drink water", "value": 9 },
+        { "label": "Sugar", "value": 5 },
+        { "label": "Scare", "value": 7 }
+      ],
+      "chartColors": ["#22D3EE", "#A78BFA", "#F59E0B", "#34D399"],
+      "backgroundColor": "#0F172A"
+    },
+    {
+      "id": "hiccup-cta",
+      "source": "",
+      "type": "hero_title",
+      "in_seconds": 28.5,
+      "out_seconds": 32.0,
+      "text": "Follow for more",
+      "subtitle": "One weird fact a day",
+      "backgroundColor": "#0F172A"
+    }
+  ],
+  "overlays": [
+    {
+      "type": "section_title",
+      "in_seconds": 7.8,
+      "out_seconds": 10.5,
+      "text": "Triggers",
+      "subtitle": "The usual suspects",
+      "accentColor": "#22D3EE"
+    },
+    {
+      "type": "stat_reveal",
+      "in_seconds": 19.0,
+      "out_seconds": 22.5,
+      "text": "68 yrs",
+      "subtitle": "Longest hiccup streak in history",
+      "accentColor": "#F59E0B",
+      "position": "bottom-right"
+    }
+  ],
+  "captions": [],
+  "audio": {}
+}
