@@ -19,8 +19,9 @@ const CHROME = path.join(
 
 const propsPath = process.argv[2];
 const outPath = process.argv[3];
+const compositionId = process.argv[4] || "Explainer";
 if (!propsPath || !outPath) {
-  console.error("Usage: node render_direct.mjs <props.json> <output.mp4>");
+  console.error("Usage: node render_direct.mjs <props.json> <output.mp4> [composition_id]");
   process.exit(1);
 }
 
@@ -51,7 +52,7 @@ console.log("Bundled:", bundleLocation);
 console.log("Selecting composition ...");
 const composition = await selectComposition({
   serveUrl: bundleLocation,
-  id: "Explainer",
+  id: compositionId,
   inputProps: props,
   browserExecutable: CHROME,
   timeoutInMilliseconds: 180000,

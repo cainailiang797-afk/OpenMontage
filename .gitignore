@@ -27,6 +27,14 @@ tests/qa/output/
 
 # Project workspaces (generated assets, renders — all regenerable)
 projects/
+# ...but keep the dreams example pipeline source files (executable, not generated)
+!projects/dreams/
+!projects/dreams/*.py
+!projects/dreams/*.json
+# ...and ignore the dreams pipeline's generated outputs (mp4/wav/tts)
+projects/dreams/*.mp4
+projects/dreams/*.wav
+projects/dreams/tts/
 
 # Corpus directories (downloaded stock clips, thumbnails, embeddings —
 # regenerable from source APIs via corpus_builder). Explicit rule even
