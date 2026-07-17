@@ -1,0 +1,147 @@
+{
+  "theme": "flat-motion-graphics",
+  "cuts": [
+    {
+      "id": "dream-hook",
+      "source": "",
+      "type": "hero_title",
+      "in_seconds": 0,
+      "out_seconds": 3.0,
+      "text": "人为什么会做梦？",
+      "subtitle": "睡眠里那个奇怪的剧场",
+      "backgroundColor": "#0F172A"
+    },
+    {
+      "id": "dream-stat",
+      "source": "",
+      "type": "stat_card",
+      "in_seconds": 3.0,
+      "out_seconds": 6.5,
+      "stat": "1/3",
+      "subtitle": "我们的一生，有 1/3 在睡眠中度过",
+      "accentColor": "#22D3EE",
+      "backgroundColor": "#0F172A"
+    },
+    {
+      "id": "dream-stat2",
+      "source": "",
+      "type": "stat_card",
+      "in_seconds": 6.5,
+      "out_seconds": 10.0,
+      "stat": "5-6 次",
+      "subtitle": "每个夜晚，平均要做 5 到 6 次梦",
+      "accentColor": "#A78BFA",
+      "backgroundColor": "#0F172A"
+    },
+    {
+      "id": "dream-stages",
+      "source": "",
+      "type": "bar_chart",
+      "in_seconds": 10.0,
+      "out_seconds": 15.5,
+      "title": "睡眠的 4 个阶段",
+      "chartData": [
+        { "label": "清醒", "value": 5 },
+        { "label": "浅睡 N1", "value": 25 },
+        { "label": "中睡 N2", "value": 45 },
+        { "label": "深睡 N3", "value": 20 },
+        { "label": "REM 快速眼动", "value": 25 }
+      ],
+      "chartColors": ["#22D3EE", "#A78BFA", "#F59E0B", "#34D399", "#EC4899"],
+      "showGrid": true,
+      "showValues": true,
+      "backgroundColor": "#0F172A"
+    },
+    {
+      "id": "dream-rem",
+      "source": "",
+      "type": "text_card",
+      "in_seconds": 15.5,
+      "out_seconds": 20.0,
+      "text": "REM 阶段\n大脑皮层高度活跃\n身体却近乎瘫痪\n\n这就是梦的舞台",
+      "color": "#F8FAFC",
+      "backgroundColor": "#0F172A"
+    },
+    {
+      "id": "dream-fun-fact",
+      "source": "",
+      "type": "callout",
+      "in_seconds": 20.0,
+      "out_seconds": 25.0,
+      "text": "1952 年，科学家首次发现 REM 睡眠，\n这才知道：梦几乎都发生在这一阶段。",
+      "callout_type": "quote",
+      "title": "科学史上的小冷知识",
+      "backgroundColor": "#1E293B",
+      "accentColor": "#F59E0B"
+    },
+    {
+      "id": "dream-functions",
+      "source": "",
+      "type": "kpi_grid",
+      "in_seconds": 25.0,
+      "out_seconds": 30.0,
+      "title": "科学家眼里的梦：四大作用",
+      "columns": 2,
+      "chartData": [
+        { "label": "记忆巩固", "value": 9 },
+        { "label": "情绪调节", "value": 8 },
+        { "label": "创造力", "value": 7 },
+        { "label": "大脑排毒", "value": 6 }
+      ],
+      "chartColors": ["#22D3EE", "#A78BFA", "#F59E0B", "#34D399"],
+      "backgroundColor": "#0F172A"
+    },
+    {
+      "id": "dream-takeaway",
+      "source": "",
+      "type": "text_card",
+      "in_seconds": 30.0,
+      "out_seconds": 34.0,
+      "text": "梦，不是噪音\n是夜班的大脑在整理白天的你",
+      "color": "#F8FAFC",
+      "backgroundColor": "#0F172A"
+    },
+    {
+      "id": "dream-cta",
+      "source": "",
+      "type": "hero_title",
+      "in_seconds": 34.0,
+      "out_seconds": 37.0,
+      "text": "关注我",
+      "subtitle": "每天一个奇怪又有趣的科普",
+      "backgroundColor": "#0F172A"
+    }
+  ],
+  "overlays": [
+    {
+      "type": "section_title",
+      "in_seconds": 10.2,
+      "out_seconds": 12.5,
+      "text": "睡眠的结构",
+      "subtitle": "一夜要循环 4-6 次",
+      "accentColor": "#22D3EE"
+    },
+    {
+      "type": "stat_reveal",
+      "in_seconds": 21.0,
+      "out_seconds": 24.0,
+      "text": "REM",
+      "subtitle": "90 分钟一次，每次约 15-20 分钟",
+      "accentColor": "#EC4899",
+      "position": "bottom-right"
+    }
+  ],
+  "captions": [],
+  "subtitles": [
+    { "start": 0.0,  "end": 3.0,  "text": "人为什么会做梦？" },
+    { "start": 3.0,  "end": 6.5,  "text": "我们的一生，有三分之一在睡眠中度过" },
+    { "start": 6.5,  "end": 10.0, "text": "每个夜晚，平均要做 5 到 6 次梦" },
+    { "start": 10.0, "end": 15.5, "text": "睡眠分为四个阶段，清醒、浅睡、中睡、深睡，还有 REM 快速眼动" },
+    { "start": 15.5, "end": 20.0, "text": "REM 阶段，大脑皮层高度活跃，身体却近乎瘫痪，这就是梦的舞台" },
+    { "start": 20.0, "end": 25.0, "text": "1952 年，科学家首次发现 REM 睡眠，这才知道梦几乎都发生在这一阶段" },
+    { "start": 25.0, "end": 30.0, "text": "科学家认为梦有四大作用：记忆巩固、情绪调节、创造力、还有大脑排毒" },
+    { "start": 30.0, "end": 34.0, "text": "梦不是噪音，是夜班的大脑在整理白天的你" },
+    { "start": 34.0, "end": 37.0, "text": "关注我，每天一个奇怪又有趣的科普" }
+  ],
+  "audio": {}
+}
